@@ -8,6 +8,8 @@ As agentic workflows transition to autonomous execution environments, third-part
 
 **October 2026 update (Module 1):** connector-specific pre-install verification for the `kirby-ai-design-system` toolstack — the Paper.design MCP server (loopback-bound transport, enumerated tool-surface allowlist, injection scan) and the Higgsfield API (secret-store credentials, endpoint egress allowlist, sandboxed asset ingress), re-verified on every version bump.
 
+**November 2026 update (Module 2):** least-privilege scoping, version/hash pinning, and `"Ask"`-before-`"Auto"` deployment guardrails for `GSC`, `Ahrefs/SEMrush`, `Spaceship`, `Vercel`, `Cloudflare`, and `Chrome/Playwright` MCPs (`references/module_2_autonomous_deployment_mcp_verification.md`).
+
 ## 🪄 The Magic Prompt
 
 Copy and paste this directly to your AI (Cursor, Windsurf, Claude Code, Antigravity):

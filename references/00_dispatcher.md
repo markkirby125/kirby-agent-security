@@ -144,6 +144,8 @@ MCP servers represent persistent sub-processes with direct tool-calling privileg
      - Semantic clustering and topic grouping of verified keyword lists.
      - Extracting heading/content gaps against live scraped competitor page outlines.
 
+8. **Autonomous Deployment MCP Gate (`module_2_autonomous_deployment_mcp_verification.md`):** For `Google Search Console`, `Ahrefs`, `SEMrush`, `Spaceship (registrar/DNS/hosting)`, `Vercel/DNS/Hosting`, `Cloudflare (DNS/Workers/Pages)`, and `Chrome/Playwright` MCPs inside `Claude Code` autonomous loops (`../../kirby-linkable-microsite-factory/SKILL.md`), pin exact package versions/hashes, enforce staging `"Ask"` approval before `"Auto"` deployment, and block unattended production DNS cutovers without human approval (keeping `./module_1_mcp_connector_pre_install_verification.md` strictly dedicated to `Paper/Higgsfield`).
+
 ---
 
 ## 6. Incident Response: Malicious Extension Remediation
@@ -174,6 +176,7 @@ Execute this checklist for every candidate tool prior to installation:
 - [ ] **Provenance:** Author identity verified; repository has authentic history.
 - [ ] **MCP Schema Cleanliness:** Tool definitions contain no secondary prompt injection prompts.
 - [ ] **SEO MCP read-only:** Ahrefs, SEMrush, and GSC keys/OAuth are read-only; no autonomous disavow, sitemap, or GSC writes.
+- [ ] **Autonomous deployment MCPs gated:** GSC, Ahrefs, SEMrush, Spaceship, Vercel, Cloudflare, and Chrome MCPs pinned by version/hash with staging `"Ask"` gate and zero unattended production DNS cutovers (`./module_2_autonomous_deployment_mcp_verification.md`), without weakening the SEO MCP read-only mandate above.
 - [ ] **No 402/x402 auto-pay:** Agent cannot autonomously settle pay-per-crawl, HTTP 402, or paid MCP invoices.
 - [ ] **LLM Keyword Guardrail:** Strictly prohibit LLMs from predicting KD/volume without live SERP data; use LLMs only for intent classification, clustering, and gap analysis on live datasets.
 - [ ] **Risk Score:** Calculated risk score is ≤39.
